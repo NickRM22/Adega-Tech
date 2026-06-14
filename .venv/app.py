@@ -11,9 +11,9 @@ def init() ->str:
     ▒█▄▄█ ▒█░▒█ ▒█▀▀▀ ▒█░▄▄ ▒█▄▄█ 　 ▒█░▒█ ▒█░░▒█ 　 ▒█▄▄█ ▒█▄▄▄█ ░▒█░░ ▒█▀▀█ ▒█░░▒█ ▒█▒█▒█ 
     ▒█░▒█ ▒█▄▄▀ ▒█▄▄▄ ▒█▄▄█ ▒█░▒█ 　 ▒█▄▄▀ ▒█▄▄▄█ 　 ▒█░░░ ░░▒█░░ ░▒█░░ ▒█░▒█ ▒█▄▄▄█ ▒█░░▀█
         
-    Seja bem-vindo(a) a Adega do Python.
-    Aqui você pode obter informações legais e curiosas sobre qualquer linguagem de programação,
-    caso queira a informação de uma linguagem que não esteja presente, solicite-a na aba "Solicitação"
+    Seja bem-vindo(a) à Adega do Python.
+    Aqui você pode obter informações legais e curiosas sobre qualquer linguagem de programação.
+    Caso queira informações sobre uma linguagem que não esteja presente, solicite-as na aba "Solicitação".
     
     Digite uma das seguintes opções:
 
@@ -21,11 +21,11 @@ def init() ->str:
     
     2 - Informações de Tecnologias
 
-    3 - Informações de IA/LLMS
+    3 - Informações de IA/LLMs
 
     4 - Informações de Hardware
     
-    5- Sair
+    5 - Sair
     """
 
 def main():
@@ -35,7 +35,7 @@ def main():
         opcao = int(input("Escolha uma opção: "))
         opcoes(opcao)
     except ValueError as e:
-        print(f"Erro! {e} indetificado.")
+        print(f"Erro! {e} identificado.")
 
 def llms():
     clear_screen()
@@ -132,14 +132,14 @@ Principais características:
     - Multiplataforma;
     - Interpretada;
     - Open source;
-    - Identação obrigatória.
+    - Indentação obrigatória.
                   
 Áreas de aplicação:
     - Data Science;
     - Machine learning (ML);
     - Automação;
     - Análise de dados;
-    - Cyber segurança.
+    - Cibersegurança.
     
 Principais Frameworks:
     - Django;
@@ -153,9 +153,9 @@ Curiosidades:
 • O Python 2 foi oficialmente descontinuado em 2020, sendo o Python 3 a versão atual e recomendada para desenvolvimento.
                   
 
-    """)
-            input("Pressione ENTER  para voltar ao menu")
-            return
+            """)
+            input("Pressione ENTER para voltar ao menu")
+            main()
         case 2:
             clear_screen()
             print("""
@@ -195,7 +195,7 @@ Curiosidades:
  - Foi a linguagem mais popular do mundo por mais de uma década e ainda domina o mercado corporativo global.
  - É amplamente utilizada por grandes empresas como Google, Amazon, Netflix e Oracle.
                   """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 3:
             clear_screen()
@@ -236,7 +236,7 @@ Curiosidades:
  - É a única linguagem de programação nativa dos navegadores, sendo indispensável para o desenvolvimento web.
  - O TypeScript surgiu como uma extensão do JavaScript para resolver os problemas causados pela tipagem dinâmica.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 4:
             clear_screen()
@@ -277,7 +277,7 @@ Curiosidades:
  - Praticamente todos os sistemas operacionais modernos, incluindo Linux, Windows e macOS, têm grandes partes escritas em C.
  - É considerada a linguagem mais influente da história, servindo de base para C++, Java, Python e diversas outras.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 5:
             clear_screen()
@@ -321,7 +321,7 @@ Curiosidades:
  - Chrome, Firefox e grande parte do Photoshop são escritos em C++.
  - É amplamente utilizada por empresas como Adobe, Epic Games, Microsoft e NASA.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 6:
             clear_screen()
@@ -365,7 +365,7 @@ Curiosidades:
  - Foi criada por Anders Hejlsberg, o mesmo desenvolvedor por trás do Turbo Pascal e do Delphi.
  - Hoje é open-source e roda em Linux e macOS, indo além de suas origens no ecossistema Microsoft.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 7:
             clear_screen()
@@ -406,7 +406,7 @@ Curiosidades:
  - A linguagem foi idealizada enquanto os engenheiros do Google esperavam o C++ compilar, nascendo da frustração com ferramentas lentas.
  - É amplamente adotada por empresas como Uber, Dropbox, Cloudflare e HashiCorp.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 8:
             clear_screen()
@@ -446,7 +446,7 @@ Curiosidades:
  - GitHub, Shopify e o Twitter original foram construídos com Ruby on Rails.
  - Seu criador, Matz, afirmou que o objetivo era criar uma linguagem que fosse divertida de programar — não apenas eficiente.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 9:
             clear_screen()
@@ -487,7 +487,7 @@ Curiosidades:
  - Grandes plataformas como Facebook, WordPress e Wikipedia foram construídas com PHP, consolidando sua presença na web.
  - O PHP é a linguagem back-end mais utilizada na web, presente em mais de 75'%' dos sites com linguagem server-side conhecida, segundo a W3Techs.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 10:
             clear_screen()
@@ -528,14 +528,14 @@ Curiosidades:
  - Em apenas três anos após seu lançamento, já figurava entre as dez linguagens mais populares do mundo segundo o TIOBE Index e a RedMonk.
  - Swift costuma ser até 2,6x mais rápida que o Objective-C, a linguagem que veio substituir no ecossistema Apple.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 11:
-            input("Pressione ENTER  para voltar ao menu de opções")
+            input("Pressione ENTER para voltar ao menu de opções")
             main()
         case _:
-            print(...)
-            input("Pressione ENTER  para voltar ao menu")
+            print("Opção inválida.")
+            input("Pressione ENTER para voltar ao menu")
             main()
 
 def sobre_tecnologias(tecnologia: int):
@@ -580,7 +580,7 @@ Curiosidades:
  - O logotipo do Bluetooth é a fusão das iniciais rúnicas do rei Harald: "H" e "B".
 
 """)   
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 2:
             clear_screen()
@@ -620,7 +620,7 @@ Curiosidades:
  - A base tecnológica do Wi-Fi tem raízes na Segunda Guerra Mundial: a atriz Hedy Lamarr patenteou em 1942 um sistema de comunicação por rádio que anos depois inspiraria o desenvolvimento da tecnologia.
  - O logotipo do Wi-Fi foi inspirado no símbolo do Yin e Yang do taoísmo, representando a capacidade de conectar dispositivos completamente diferentes.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 3:
             clear_screen()
@@ -657,10 +657,10 @@ Sistemas equivalentes:
 
 Curiosidades:
  - A ideia do GPS surgiu em 1957, quando cientistas do MIT perceberam que podiam rastrear o satélite soviético Sputnik pelo efeito Doppler nos seus sinais de rádio.
- - Até o ano 2000, o governo dos EUA inservia erros propositais no sinal civil para limitar a precisão a 90 metros — o presidente Bill Clinton assinou o fim dessa interferência.
+ - Até o ano 2000, o governo dos EUA inseria erros propositais no sinal civil para limitar a precisão a 90 metros — o presidente Bill Clinton assinou o fim dessa interferência.
  - O funcionamento do GPS exige correções da teoria da relatividade de Einstein: sem elas, o sistema acumularia erros de quilômetros por dia.                 
 """)        
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 4:
             clear_screen()
@@ -674,7 +674,7 @@ Criador: Guglielmo Marconi
 
 Ano de lançamento: 1896
 
-O Rádio foi criado para permitir a comunicação a distância sem o uso de fios — sendo o primeiro meio eletrônico de comunicação de massa da história, revolucionando a transmissão de informação pelo mundo.
+O rádio foi criado para permitir a comunicação a distância sem o uso de fios — sendo o primeiro meio eletrônico de comunicação de massa da história, revolucionando a transmissão de informações pelo mundo.
 
 Principais características:
     - Transmissão por ondas eletromagnéticas;
@@ -700,14 +700,14 @@ Curiosidades:
  - Foi graças ao rádio que parte dos passageiros do Titanic, em 1912, conseguiu ser resgatada a tempo — o sinal de socorro foi enviado pela tecnologia de telegrafia sem fio de Marconi.
  - A paternidade da invenção é disputada: Nikola Tesla teve sua patente reconhecida pela Suprema Corte dos EUA em 1943, e o padre brasileiro Roberto Landell de Moura também realizou transmissões sem fio antes de Marconi.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 5:
-            input("Pressione ENTER  para voltar ao menu de opções")
+            input("Pressione ENTER para voltar ao menu de opções")
             main()
         case _:
-            print(...)
-            input("Pressione ENTER  para voltar ao menu")
+            print("Opção inválida.")
+            input("Pressione ENTER para voltar ao menu")
             main()
 
 def sobre_ia(artificial: int):
@@ -750,7 +750,7 @@ Curiosidades:
  - A Anthropic foi fundada em 2021 por ex-pesquisadores da OpenAI, incluindo alguns dos criadores do GPT-3, após divergências sobre a direção de segurança da empresa.
  - Em menos de três anos, a Anthropic passou de US$ 1 bilhão para US$ 19 bilhões em receita anualizada — um dos crescimentos mais rápidos da história do software B2B.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 2:
             clear_screen()
@@ -790,7 +790,7 @@ Curiosidades:
  - A OpenAI foi fundada em 2015 como uma organização sem fins lucrativos, tendo entre seus fundadores Elon Musk — que mais tarde se afastou da empresa e se tornou um crítico público dela.
  - GPT significa "Generative Pre-Trained Transformer" — uma referência à arquitetura Transformer, publicada pelo Google em 2017, que se tornou a base de praticamente todos os grandes modelos de linguagem modernos.                 
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 3:
             clear_screen()
@@ -830,13 +830,8 @@ Curiosidades:
  - Em março de 2025, o Google anunciou a substituição completa do Google Assistente pelo Gemini em seus dispositivos, encerrando oficialmente a era do assistente de voz lançado em 2016.
  - O Gemini Nano é capaz de rodar diretamente no dispositivo, sem conexão com a nuvem — um feito técnico que permite privacidade e respostas rápidas mesmo offline.
 """)
-            input('')
-            print(llms())
-            try:
-                artificial = int(input('Escolha uma IA: '))
-                sobre_ia(artificial)
-            except ValueError as e:
-                print(f"Erro! {e} identificado.")
+            input("Pressione ENTER para voltar ao menu")
+            main()
         case 4:
             clear_screen()
             print("""
@@ -875,7 +870,7 @@ Curiosidades:
  - Seus quatro fundadores vieram de grandes empresas de IA: OpenAI, Meta AI, Google Brain e Databricks — reunindo experiência das principais frentes da pesquisa em inteligência artificial.
  - Tanto a Apple quanto a Meta chegaram a discutir internamente a aquisição da Perplexity, sinalizando o interesse das big techs no modelo de busca conversacional como substituto do Google.                  
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 5:
             clear_screen()
@@ -915,13 +910,14 @@ Curiosidades:
  - O lançamento do R1, em janeiro de 2025, fez o valor de mercado da Nvidia despencar US$ 589 bilhões em um único dia, o maior colapso de valor de mercado em um dia na história da bolsa americana.
  - O fundador Liang Wenfeng começou a comprar milhares de chips Nvidia em 2021, antes das sanções dos EUA, prevendo o que viria a seguir — e usando esse estoque para treinar os modelos mesmo com as restrições de exportação.
 """)
-            input("Pressione ENTER  para voltar ao menu")
+            input("Pressione ENTER para voltar ao menu")
             main()
         case 6:
-            input("Pressione ENTER  para voltar ao menu de opções")
+            input("Pressione ENTER para voltar ao menu de opções")
             main()
         case _:
-            input("Pressione ENTER  para voltar ao menu")
+            print("Opção inválida.")
+            input("Pressione ENTER para voltar ao menu")
             main()
             
 def opcoes(opcao: int) ->None:
@@ -934,9 +930,11 @@ def opcoes(opcao: int) ->None:
                     linguagem = int(input("Escolha a linguagem: "))
 
                     if linguagem == 11:
-                        break
+                        main()
+                        return
 
                     sobre_linguagens(linguagem)
+                    return
 
                 except ValueError:
                     input("Digite um número válido.")
@@ -948,9 +946,11 @@ def opcoes(opcao: int) ->None:
                     tecnologia = int(input('Escolha uma tecnologia: '))
 
                     if tecnologia == 5:  # opção VOLTAR
-                        break
+                        main()
+                        return
 
                     sobre_tecnologias(tecnologia)
+                    return
 
                 except ValueError:
                     input("Digite um número válido.")
@@ -962,15 +962,24 @@ def opcoes(opcao: int) ->None:
                     artificial = int(input('Escolha uma IA: '))
 
                     if artificial == 6:  # opção VOLTAR
-                        break
+                        main()
+                        return
 
                     sobre_ia(artificial)
+                    return
 
                 except ValueError:
                     input("Digite um número válido.")
         case 5:
             print("Encerrando...")
+        case 4:
+            print("Opção de hardware ainda não disponível.")
+            input("Pressione ENTER para voltar ao menu")
+            main()
+        case _:
+            print("Opção inválida.")
+            input("Pressione ENTER para voltar ao menu")
+            main()
 
 if __name__ == "__main__":
     main()
-
